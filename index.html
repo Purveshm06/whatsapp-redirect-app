@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Redirect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">💬</div>
+
+    <h1>WhatsApp Redirect</h1>
+    <p>Enter mobile number to start chat</p>
+
+    <div class="phone-box">
+
+        <select id="countryCode">
+            <option value="91">🇮🇳 +91</option>
+            <option value="1">🇺🇸 +1</option>
+            <option value="44">🇬🇧 +44</option>
+            <option value="971">🇦🇪 +971</option>
+        </select>
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Enter Mobile Number"
+            maxlength="10"
+            autofocus
+        >
+
+    </div>
+
+    <button onclick="redirectWhatsApp()">
+        Open WhatsApp
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
