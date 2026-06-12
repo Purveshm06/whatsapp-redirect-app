@@ -1,0 +1,29 @@
+{
+  "name": "whatsapp-redirect-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Purveshm06/whatsapp-redirect-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Purveshm06/whatsapp-redirect-app/issues"
+  },
+  "homepage": "https://github.com/Purveshm06/whatsapp-redirect-app#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "geoip-lite": "^2.0.2",
+    "mongoose": "^9.7.0",
+    "ua-parser-js": "^2.0.10"
+  }
+}
